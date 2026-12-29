@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nút Home Ảo</string>
+    <string name="service_label">Nút Home Ảo (Chạm về Màn hình chính)</string>
+    <string name="service_description">Hiển thị một nút tròn nổi trên màn hình. Chạm 1 lần để trở về Màn hình chính (Home), nhấn giữ và kéo để đổi vị trí nút.</string>
+</resources>
